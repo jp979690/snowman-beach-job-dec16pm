@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Snowman on his first beach job: a 1024x1024 cartoon.
+"""
+Revision: README badges and bounty link added.
+Snowman on his first beach job: a 1024x1024 cartoon.
 
 A cheerful snowman sells ice cream under a striped beach
 umbrella, one arm proudly holding a triple-scoop cone while
